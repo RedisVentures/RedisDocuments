@@ -16,4 +16,5 @@ Redis Documentation Domain Takeover by @mwhx-404
    commands
    redismodules
    clustering
+   backoff
 
