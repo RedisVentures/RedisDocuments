@@ -3,7 +3,7 @@
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-Redis Documentation Domain Takeoveeeeeeeeer
+Redis Documentation Domain Takeover by @mwhx-404
 
 ============================
 
@@ -16,4 +16,5 @@ documentation for details.
    :maxdepth: 2
    :caption: Contents:
    commands
+   redismodules
 
